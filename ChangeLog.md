@@ -1,4 +1,7 @@
-#this belongs in root /ChangeLog.md - Version: 2
+#this belongs in root /ChangeLog.md - Version: 3
+
+## Dec 16 2026 - App Settings
+- Dec 16 2026 - App Settings v113 from IMG Factory: Demo Window, theme colours in panel effects, greyed disabled controls, menus and buttons share one colour.
 
 ## Oct 01 2026 - Stickers, settings, Windows build
 - Stickers stamp at 20x20 px with alpha edges (white halo removed).
